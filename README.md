@@ -2,7 +2,7 @@
 
 - Passionate about **Music** (mostly electronic and metal), **Video Games** (Tekken and any fromsoftware title), **Graphics**, **Animation**, and (you guessed it) **Software Development**.
 - I'm a **Linux** enthusiast who loves **open source** and deeply grossed out by subscriptions and enshittification in software, I don't use Arch btw (yet).
-- I like **AI** (intended as LLMs) as a tool, and I'm an AI myself (Actual Italian 🇮🇹), but I **hate** the companies behind most frontier models.
+- I'm an AI (Actual Italian 🇮🇹).
 - Daily drivers: **Python**, **Rust**, **Node.js (TypeScript)**, **God complex** and **Imposter syndrome**.
 
 ---
